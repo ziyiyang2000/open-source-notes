@@ -1,20 +1,21 @@
 # Open Source Notes
 
-Personal notes about contributing to open source projects.
+Personal notes on contributing to open source.
 
-## How I Contribute
+## How I contribute
+
 - Reporting issues and bugs
 - Improving documentation
 - Triaging issues
-- Small code fixes when possible
+- Small code fixes when I can
 
-## Learning Goals
-- Better understand project workflows
-- Contribute more meaningfully to the community
-- Help maintainers with support
+## Learning goals
 
-## Resources
-- [GitHub Sponsors](https://github.com/sponsors)
-- Open source contribution guides
+- Understand project workflows more clearly
+- Contribute in ways that actually help maintainers
 
-Feel free to suggest improvements or collaborate!
+## Notes in this repo
+
+- [Contribution ideas](contribution-ideas.md)
+
+Suggestions and improvements are welcome.
